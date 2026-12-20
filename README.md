@@ -40,13 +40,4 @@ Sou formado em Engenharia de Software pelo Centro Universitário Campo Real, no 
 
 ---
 
-## 📊 Estatísticas
-
-<p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=almeidalh&show_icons=true&theme=tokyonight&hide_border=false&locale=pt-br&custom_title=Estatísticas%20do%20GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=almeidalh&layout=compact&theme=tokyonight&locale=pt-br&custom_title=Tecnologias" />
-</p>
-
----
-
 🌎 Inglês fluente · 🎓 Bacharel em Engenharia de Software (2022–2026)
